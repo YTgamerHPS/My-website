@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RaizenSMP | YTgamerHPS</title>
+<meta name="description" content="Portfolio of Harsh Pratap Singh (YTgamerHPS), Minecraft server developer.">
+<link rel="icon" href="avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Pixelify+Sans:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="home" href="index.html" aria-label="Go to home"><img src="avatar.jpg" alt="YTgamerHPS"><span>YTgamerHPS</span></a>
+    <div class="links"><a href="client.html" class="active">RaizenSMP</a><a href="about.html">About</a><a href="#contact">Contact</a></div>
+  </div>
+</nav>
+<section class="page">
+  <div class="wrap">
+    <h2 class="reveal">Client: RaizenSMP</h2>
+    <p class="sub reveal">Live status and everything you need to join the server.</p>
+
+    <div class="stack">
+      <div class="card reveal">
+        <div class="client">
+          <img src="raizen-logo.png" alt="Raizen SMP logo">
+          <div><span class="badge">Minecraft SMP</span><p style="color:var(--muted);margin-top:6px">Java and Bedrock supported.</p></div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <div class="stats" aria-live="polite">
+          <div><b><span class="dot" id="dot"></span><span id="state">Checking...</span></b><span>Java status</span></div>
+          <div><b id="players">-</b><span>Players online</span></div>
+          <div><b id="version">-</b><span>Version</span></div>
+          <div><b><span class="dot" id="bdot"></span><span id="bstate">Checking...</span></b><span>Bedrock status</span></div>
+        </div>
+      </div>
+
+      <div class="card reveal">
+        <h3>How to join</h3>
+        <button class="ipbox" type="button" data-copy="play.raizensmp.fun"><span><small>Java IP</small><strong>play.raizensmp.fun</strong></span><small>Tap to copy</small></button>
+        <button class="ipbox" type="button" data-copy="play.raizensmp.fun"><span><small>Bedrock IP</small><strong>play.raizensmp.fun</strong></span><small>Tap to copy</small></button>
+        <button class="ipbox" type="button" data-copy="19141"><span><small>Bedrock Port</small><strong>19141</strong></span><small>Tap to copy</small></button>
+        <div class="btns">
+          <a class="btn" href="https://discord.gg/WzwQ72yF2r" target="_blank" rel="noopener">Join Discord</a>
+          <a class="btn alt" href="https://minecraftservers.org/server/696757" target="_blank" rel="noopener">Vote for server</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap reveal">
+    <h2>Let's connect</h2>
+    <div class="btns">
+      <button class="btn" type="button" data-copy="YTgamerHPS">Discord: YTgamerHPS</button>
+      <a class="btn alt" href="https://instagram.com/harshpratapsinghyt2" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn alt" href="mailto:harshpratapsinghyt12345@gmail.com">Gmail</a>
+    </div>
+    <small id="copyNote">Tap Discord to copy my ID.</small>
+    <small>&copy; 2026 Harsh Pratap Singh. Not affiliated with Mojang or Microsoft.</small>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

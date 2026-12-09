@@ -92,3 +92,22 @@ footer small{display:block;margin-top:28px;color:var(--muted)}
 .hero{min-height:calc(100vh - 40px)}
 .hero .btns{justify-content:center;margin-top:0}
 @media(max-width:480px){.links a:nth-child(3){display:inline}}
+
+/* Fixes: nav wraps (no cut-off Contact), not fixed, so no overlap */
+nav{position:sticky;top:0;left:auto;right:auto}
+nav .wrap{height:auto;flex-wrap:wrap;gap:6px 22px;padding-top:10px;padding-bottom:10px}
+.links{flex-wrap:wrap;gap:4px 18px}
+.links a{padding:4px 2px}
+.links a:nth-child(3){display:inline!important}
+.home{margin-right:6px}
+.page{padding-top:40px}
+.hero{padding-top:40px}
+.muted{color:var(--muted)}.mt{margin-top:6px}
+
+/* Nav fixes: proper gaps, Contact always visible */
+nav .wrap{gap:12px}
+.home{min-width:0}
+.home span{white-space:nowrap}
+.links{gap:18px;white-space:nowrap;flex-shrink:0}
+.mt{color:var(--muted);margin-top:6px}
+@media(max-width:560px){.home span{display:none}.links{gap:16px;font-size:.95rem}}
